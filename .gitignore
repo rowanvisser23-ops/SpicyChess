@@ -1,0 +1,21 @@
+# Godot 4 .gitignore
+
+# Import files
+*.import
+*.remap
+
+# Backup files
+*.tscn~*
+
+# Godot editor files
+/.godot/
+
+# Exported files
+export_presets.cfg
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
